@@ -328,3 +328,4 @@ To check the status of cached licenses, run the following command:
 licensed status
 ```
 x1
+x2
